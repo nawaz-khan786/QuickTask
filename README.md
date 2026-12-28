@@ -35,7 +35,7 @@ QuickTask is a simple and modern single-screen Android application built using K
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/nawaz-khan786/QuickTask.git
    ```
 
 2. Open the project in Android Studio.
@@ -59,6 +59,7 @@ The application uses Jetpack Compose state management with `remember` and `mutab
 The application was run on an Android emulator.
 
 Tested functionality:
+
 - Application launch.
 - Adding tasks.
 - Empty task validation.
